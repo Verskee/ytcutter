@@ -2,6 +2,8 @@
 
 A small local app for downloading a YouTube video and trimming it.
 
+![YT Cutter screenshot](docs/screenshot.png)
+
 ## Requirements
 - Python 3.10+ (with tkinter, which the standard Windows installer includes)
 - ffmpeg on PATH (`winget install Gyan.FFmpeg`)
